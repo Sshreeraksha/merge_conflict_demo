@@ -1,1 +1,3 @@
-print("hi from main branch")
+def greet():
+    print("hi from main branch-updated")
+greet()
